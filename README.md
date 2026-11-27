@@ -129,3 +129,8 @@ This recommendation is a data-informed starting point. Component costs, chipset 
 - Google Colab
 - Git and GitHub
 
+## Project Links
+
+- [View Live Dashboard](https://tanishqkhavate-glitch.github.io/smartphone-feature-price-analysis/)
+- [Watch Project Presentation](project_presentation.mp4)
+
